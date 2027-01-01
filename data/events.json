@@ -1,44 +1,26 @@
 [
   {
-    "name": "2027自贡恐龙半程马拉松",
-    "race_date": "2027-03-07T08:30:00+08:00",
-    "province": "四川",
+    "name": "2027南京北岸马拉松",
+    "race_date": "2027-03-21T07:30:00+08:00",
+    "province": "江苏",
     "city": "",
     "country": "中国",
     "category": "A类",
     "registration_start": null,
-    "registration_end": null,
+    "registration_end": "2027-01-18T23:59:00+08:00",
     "registration_platform": "",
     "source_name": "闹跑",
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：额满即止。需以赛事官方公告复核。",
-    "first_seen_at": "2026-12-31T10:47:22+08:00"
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：17天后截止。需以赛事官方公告复核。",
+    "first_seen_at": "2027-01-01T10:46:15+08:00"
   },
   {
-    "name": "2027广元半程马拉松",
-    "race_date": "2027-03-28T08:00:00+08:00",
-    "province": "四川",
-    "city": "",
-    "country": "中国",
-    "category": "A类",
-    "registration_start": null,
-    "registration_end": "2027-01-21T23:59:00+08:00",
-    "registration_platform": "",
-    "source_name": "闹跑",
-    "source_url": "https://www.nowrun.cn/",
-    "app_only": false,
-    "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：21天后截止。需以赛事官方公告复核。",
-    "first_seen_at": "2026-12-31T10:47:22+08:00"
-  },
-  {
-    "name": "2027上海苏州河半程马拉松",
-    "race_date": "2027-02-28T07:00:00+08:00",
-    "province": "上海",
+    "name": "2027鹰潭龙虎山马拉松",
+    "race_date": "2027-04-11T07:30:00+08:00",
+    "province": "江西",
     "city": "",
     "country": "中国",
     "category": "C类",
@@ -49,17 +31,17 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：今日截止。需以赛事官方公告复核。",
-    "first_seen_at": "2026-12-28T10:11:25+08:00"
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：额满即止。需以赛事官方公告复核。",
+    "first_seen_at": "2027-01-01T10:46:15+08:00"
   },
   {
-    "name": "2027无锡马拉松",
-    "race_date": "2027-03-14T07:00:00+08:00",
-    "province": "江苏",
+    "name": "2027铜陵半程马拉松",
+    "race_date": "2027-04-11T08:00:00+08:00",
+    "province": "安徽",
     "city": "",
     "country": "中国",
-    "category": "A类",
+    "category": "C类",
     "registration_start": null,
     "registration_end": null,
     "registration_platform": "",
@@ -67,27 +49,9 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：今日截止。需以赛事官方公告复核。",
-    "first_seen_at": "2026-12-08T15:44:15+08:00"
-  },
-  {
-    "name": "2027富平半程马拉松",
-    "race_date": "2027-03-28T07:30:00+08:00",
-    "province": "陕西",
-    "city": "",
-    "country": "中国",
-    "category": "B类",
-    "registration_start": null,
-    "registration_end": null,
-    "registration_platform": "",
-    "source_name": "闹跑",
-    "source_url": "https://www.nowrun.cn/",
-    "app_only": false,
-    "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：今日截止。需以赛事官方公告复核。",
-    "first_seen_at": "2026-12-17T10:29:21+08:00"
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：额满即止。需以赛事官方公告复核。",
+    "first_seen_at": "2027-01-01T10:46:15+08:00"
   },
   {
     "name": "2027温州龙湾半程马拉松",
@@ -103,8 +67,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：3天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：2天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-19T09:21:16+08:00"
   },
   {
@@ -121,8 +85,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：4天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：3天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-22T11:20:53+08:00"
   },
   {
@@ -139,8 +103,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：5天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：4天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-23T10:27:22+08:00"
   },
   {
@@ -157,8 +121,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：5天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：4天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-19T09:21:16+08:00"
   },
   {
@@ -175,8 +139,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：5天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：4天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-30T10:44:11+08:00"
   },
   {
@@ -193,8 +157,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：5天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：4天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-22T11:20:53+08:00"
   },
   {
@@ -211,8 +175,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：5天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：4天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-19T09:21:16+08:00"
   },
   {
@@ -229,8 +193,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：6天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：5天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-28T10:11:25+08:00"
   },
   {
@@ -247,8 +211,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：7天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：6天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-29T12:13:48+08:00"
   },
   {
@@ -265,8 +229,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：15天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：14天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-19T09:21:16+08:00"
   },
   {
@@ -283,8 +247,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：15天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：14天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-31T10:47:22+08:00"
   },
   {
@@ -301,8 +265,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：18天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：17天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-25T10:37:22+08:00"
   },
   {
@@ -319,9 +283,27 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：19天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：18天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-30T10:44:11+08:00"
+  },
+  {
+    "name": "2027广元半程马拉松",
+    "race_date": "2027-03-28T08:00:00+08:00",
+    "province": "四川",
+    "city": "",
+    "country": "中国",
+    "category": "A类",
+    "registration_start": null,
+    "registration_end": "2027-01-21T23:59:00+08:00",
+    "registration_platform": "",
+    "source_name": "闹跑",
+    "source_url": "https://www.nowrun.cn/",
+    "app_only": false,
+    "verified": false,
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：20天后截止。需以赛事官方公告复核。",
+    "first_seen_at": "2026-12-31T10:47:22+08:00"
   },
   {
     "name": "2027芜湖马拉松",
@@ -337,8 +319,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：22天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：21天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-19T09:21:16+08:00"
   },
   {
@@ -355,8 +337,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：24天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：23天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-25T10:37:22+08:00"
   },
   {
@@ -373,8 +355,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：24天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：23天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-08T15:44:15+08:00"
   },
   {
@@ -391,8 +373,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：35天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：34天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-29T12:13:48+08:00"
   },
   {
@@ -409,8 +391,8 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：49天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：48天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-30T10:44:11+08:00"
   },
   {
@@ -427,9 +409,27 @@
     "source_url": "https://www.nowrun.cn/",
     "app_only": false,
     "verified": false,
-    "last_checked_at": "2026-12-31T10:47:22+08:00",
-    "notes": "公开首页报名中卡片：54天后截止。需以赛事官方公告复核。",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：53天后截止。需以赛事官方公告复核。",
     "first_seen_at": "2026-12-16T17:51:42+08:00"
+  },
+  {
+    "name": "2027自贡恐龙半程马拉松",
+    "race_date": "2027-03-07T08:30:00+08:00",
+    "province": "四川",
+    "city": "",
+    "country": "中国",
+    "category": "A类",
+    "registration_start": null,
+    "registration_end": null,
+    "registration_platform": "",
+    "source_name": "闹跑",
+    "source_url": "https://www.nowrun.cn/",
+    "app_only": false,
+    "verified": false,
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
+    "notes": "公开首页报名中卡片：额满即止。需以赛事官方公告复核。",
+    "first_seen_at": "2026-12-31T10:47:22+08:00"
   },
   {
     "name": "Tokyo Marathon 2027",
@@ -446,7 +446,7 @@
     "source_url": "https://www.marathon.tokyo/en/participants/",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:23+08:00",
+    "last_checked_at": "2027-01-01T10:46:15+08:00",
     "notes": "General entry window from the official Tokyo Marathon website.",
     "first_seen_at": "2026-08-04T22:22:23+08:00"
   },
@@ -682,7 +682,7 @@
     "source_url": "https://mogan.utmb.world",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:38+08:00",
+    "last_checked_at": "2027-01-01T10:47:20+08:00",
     "notes": "Registration status and race date from the official website.",
     "first_seen_at": "2026-11-11T09:57:38+08:00"
   },
@@ -704,7 +704,7 @@
     "source_url": "https://xiamen.utmb.world",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:38+08:00",
+    "last_checked_at": "2027-01-01T10:47:20+08:00",
     "notes": "Registration status and race date from the official website.",
     "first_seen_at": "2026-08-04T22:22:39+08:00"
   },
@@ -726,7 +726,7 @@
     "source_url": "https://dajingmen.utmb.world",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:38+08:00",
+    "last_checked_at": "2027-01-01T10:47:20+08:00",
     "notes": "Registration status and race date from the official website.",
     "first_seen_at": "2026-08-04T22:22:39+08:00"
   },
@@ -748,7 +748,7 @@
     "source_url": "https://mount-yun.utmb.world",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:38+08:00",
+    "last_checked_at": "2027-01-01T10:47:20+08:00",
     "notes": "Registration status and race date from the official website.",
     "first_seen_at": "2026-08-04T22:22:39+08:00"
   },
@@ -770,7 +770,7 @@
     "source_url": "https://shudao.utmb.world",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:38+08:00",
+    "last_checked_at": "2027-01-01T10:47:20+08:00",
     "notes": "Registration status and race date from the official website.",
     "first_seen_at": "2026-08-04T22:22:39+08:00"
   },
@@ -792,7 +792,7 @@
     "source_url": "https://translantau.utmb.world",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:38+08:00",
+    "last_checked_at": "2027-01-01T10:47:20+08:00",
     "notes": "Registration status and race date from the official website.",
     "first_seen_at": "2026-08-04T22:22:39+08:00"
   },
@@ -814,7 +814,7 @@
     "source_url": "https://sport.luojiweiye.com/api/H5/website/nav_info?id=968&type=1&website_id=9",
     "app_only": false,
     "verified": true,
-    "last_checked_at": "2026-12-31T10:47:39+08:00",
+    "last_checked_at": "2027-01-01T10:47:21+08:00",
     "notes": "Registration status and race date from the official website.",
     "first_seen_at": "2026-08-04T22:22:39+08:00"
   }
